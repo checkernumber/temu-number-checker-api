@@ -3,10 +3,10 @@
   "brand": "CheckNumber",
   "slug": "temu-number-checker-api",
   "repository": "checkernumber/temu-number-checker-api",
-  "description": "Asynchronous file-based Temu checks.",
+  "description": "CheckNumber removed Temu Number Checker API from its public catalog on December 12, 2026.",
   "official_site": "https://checknumber.ai",
-  "landing_page": "https://checknumber.ai/products/temu",
-  "canonical_docs": "https://docs.checknumber.ai/temu-checker",
+  "landing_page": null,
+  "canonical_docs": null,
   "dashboard": "https://platform.checknumber.ai",
   "base_url": "https://api.checknumber.ai",
   "mode": "async",
@@ -14,20 +14,7 @@
     "type": "api_key",
     "header": "X-API-Key"
   },
-  "endpoints": {
-    "create_task": {
-      "method": "POST",
-      "path": "/v1/tasks"
-    },
-    "get_task": {
-      "method": "POST",
-      "path": "/v1/gettasks"
-    },
-    "balance": {
-      "method": "GET",
-      "path": "/v1/balance"
-    }
-  },
+  "endpoints": {},
   "input": {
     "file_format": "text file, one E.164 phone number per line according to task type"
   },
@@ -35,7 +22,7 @@
     {
       "task_type": "temu",
       "name": "Number Checker",
-      "doc_slug": "temu-checker",
+      "doc_slug": null,
       "input_kind": "phone",
       "min_numbers": 1,
       "max_numbers": 100000,
@@ -45,11 +32,14 @@
       ],
       "product_id": 72,
       "min_billable_numbers": 1000,
-      "available": true
+      "available": false,
+      "status": "retired"
     }
   ],
   "pricing_url": "https://checknumber.ai/pricing",
   "maintainer": "CheckNumber",
   "license": "MIT",
-  "last_reviewed": "2026-10-30"
+  "last_reviewed": "2026-12-14",
+  "status": "retired",
+  "retired_reason": "CheckNumber removed Temu Number Checker API from its public catalog on December 12, 2026."
 }
